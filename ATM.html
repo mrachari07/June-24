@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ATM Withdrawal System</title>
+</head>
+<body>
+
+<script>
+
+console.log("================================");
+console.log("      ATM WITHDRAWAL SYSTEM");
+console.log("================================");
+
+let balance = Number(prompt("Enter Account Balance:"));
+let withdrawalAmount = Number(prompt("Enter Withdrawal Amount:"));
+
+if (withdrawalAmount <= balance) {
+
+    let remainingBalance = balance - withdrawalAmount;
+
+    console.log("Withdrawal Successful");
+    console.log("Withdrawn Amount : ₹" + withdrawalAmount);
+    console.log("Remaining Balance: ₹" + remainingBalance);
+
+} else {
+
+    console.log("Withdrawal Failed");
+    console.log("Insufficient Balance");
+}
+
+</script>
+
+</body>
+</html>

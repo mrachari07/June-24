@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Traffic Signal System</title>
+</head>
+<body>
+
+<script>
+
+console.log("================================");
+console.log("      TRAFFIC SIGNAL SYSTEM");
+console.log("================================");
+
+let color = prompt("Enter Signal Color (Red, Yellow, Green):");
+color = color.toLowerCase();
+switch(color) {
+
+    case "red":
+        console.log("Signal Color : Red");
+        console.log("Action : Stop");
+        break;
+
+    case "yellow":
+        console.log("Signal Color : Yellow");
+        console.log("Action : Ready");
+        break;
+
+    case "green":
+        console.log("Signal Color : Green");
+        console.log("Action : Go");
+        break;
+
+    default:
+        console.log("Invalid Signal Color");
+}
+
+</script>
+
+</body>
+</html>

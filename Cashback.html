@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cashback Generator</title>
+</head>
+<body>
+
+<script>
+
+console.log("================================");
+console.log("      CASHBACK GENERATOR");
+console.log("================================");
+
+function* cashbackOffers() {
+    yield "10% Cashback";
+    yield "20% Cashback";
+    yield "50% Cashback";
+    yield "Better Luck Next Time";
+}
+
+let offers = cashbackOffers();
+console.log(offers.next().value);
+console.log(offers.next().value);
+console.log(offers.next().value);
+console.log(offers.next().value);
+
+</script>
+
+</body>
+</html>

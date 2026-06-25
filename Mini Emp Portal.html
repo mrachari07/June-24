@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mini Employee Portal</title>
+</head>
+<body>
+
+<script>
+
+console.log("=================================");
+console.log("      MINI EMPLOYEE PORTAL");
+console.log("=================================");
+
+let employees = [];
+
+function addEmployee(name, id, salary) {
+    employees.push({
+        name: name,
+        id: id,
+        salary: salary
+    });
+
+    console.log("Employee Added Successfully");
+}
+
+function viewEmployees() {
+
+    console.log("----- EMPLOYEE LIST -----");
+
+    if(employees.length === 0){
+        console.log("No Employees Found");
+        return;
+    }
+
+    for(let emp of employees){
+        console.log(
+            "Name: " + emp.name +
+            " | ID: " + emp.id +
+            " | Salary: ₹" + emp.salary
+        );
+    }
+}
+
+function calculateBonus(callback){
+
+    console.log("----- BONUS DETAILS -----");
+
+    for(let emp of employees){
+        callback(emp);
+    }
+}
+
+function bonusResult(emp){
+
+    if(emp.salary >= 50000){
+        console.log(emp.name + " Eligible For Bonus");
+    }
+    else{
+        console.log(emp.name + " Not Eligible For Bonus");
+    }
+}
+
+function searchEmployee(id){
+
+    let found = false;
+
+    for(let emp of employees){
+
+        if(emp.id == id){
+            console.log("Employee Found");
+            console.log(emp);
+            found = true;
+        }
+    }
+
+    if(!found){
+        console.log("Employee Not Found");
+    }
+}
+
+function deleteEmployee(id){
+
+    let index = employees.findIndex(emp => emp.id == id);
+
+    if(index !== -1){
+        employees.splice(index,1);
+        console.log("Employee Deleted Successfully");
+    }
+    else{
+        console.log("Employee Not Found");
+    }
+}
+
+function totalEmployees(){
+    console.log("Total Employees : " + employees.length);
+}
+
+addEmployee("Bachi",101,30000);
+addEmployee("Zoro",102,60000);
+addEmployee("Mohan",103,70000);
+
+viewEmployees();
+
+calculateBonus(bonusResult);
+
+searchEmployee(102);
+
+deleteEmployee(101);
+
+viewEmployees();
+
+totalEmployees();
+
+</script>
+
+</body>
+</html>

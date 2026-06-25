@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Food Order</title>
+</head>
+<body>
+
+<script>
+
+console.log("================================");
+console.log("      ONLINE FOOD ORDER");
+console.log("================================");
+
+function foodDelivered() {
+    console.log("Food Delivered");
+}
+
+function placeOrder(callback) {
+    console.log("Order Received");
+    console.log("Food Preparing");
+    callback();
+}
+
+placeOrder(foodDelivered);
+
+</script>
+
+</body>
+</html>
